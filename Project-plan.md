@@ -21,3 +21,4 @@
 * Extra independent work during free time
 
 ## We will use Github issues to track workload and time management.
+* We will try to complete issues sooner than later to earn extra credit
