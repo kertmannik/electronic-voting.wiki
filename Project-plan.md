@@ -1,0 +1,23 @@
+## What technologies and coding languages are we going to use?
+
+* HTML
+* CSS
+* Java + Spring Boot
+* Javascript + Angular
+* MySQL DB
+
+## Team and roles:
+* No leader, democracy rules!!!
+* Kristiina: she is our UX and design person, but she is open for everyrhing.
+* Marion: she is our DB girl, but she will also help with back-end side of the project.
+* Kert: he will do the back-end, but he will be asking for help, so yeah...
+* Everbody has enough time to commit to the project.
+
+### We will try to switch between roles to try out different aspects of web development.
+
+## Meetings:
+* Regular weekly meetings
+* Once or twice a week
+* Extra independent work during free time
+
+## We will use Github issues to track workload and time management.
