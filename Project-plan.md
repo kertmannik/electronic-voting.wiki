@@ -22,3 +22,5 @@
 
 ## We will use Github issues to track workload and time management.
 * We will try to complete issues sooner than later to earn extra credit
+
+## Phase completion can be checked on Issue page, we do not have separate document/table for that.
