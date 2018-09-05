@@ -8,7 +8,7 @@
 
 ## Team and roles:
 * No leader, democracy rules!!!
-* Kristiina: she is our UX and design person, but she is open for everyrhing.
+* Kristiina: she is our UX and design person, but she is open for everything.
 * Marion: she is our DB girl, but she will also help with back-end side of the project.
 * Kert: he will do the back-end, but he will be asking for help, so yeah...
 * Everbody has enough time to commit to the project.
