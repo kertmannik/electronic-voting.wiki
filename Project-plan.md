@@ -24,3 +24,11 @@
 * We will try to complete issues sooner than later to earn extra credit
 
 ## Phase completion can be checked on Issue page, we do not have separate document/table for that.
+
+## Timetable
+### 1. etapp
+* Rakenduse koodirepositooriumi üles seadmine (1p)
+* Prototüüp (3p)
+* Projektiplaan (5p)
+### 2. etapp
+* Rakenduse ülesseadmine testkeskkonda (5p)
