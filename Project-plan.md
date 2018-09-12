@@ -51,5 +51,13 @@
 * Andmete surumine (3p)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
 * Pangalingi kasutamine (3p)
+* Külastajate statistika kogumine (6p)
+
+### Phase V
+* Automaattestid (6p)
+* Jõudlustestid (6p)
+
+### Phase VI and Phase VII
+*  What is left...
 
 ### We have to earn 21.4p each phase to get 150p in the end.
