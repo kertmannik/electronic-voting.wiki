@@ -1,5 +1,3 @@
-# Prototype
-
 The header includes the menu bar, language changing option and login sign.
 
 ## Home page
