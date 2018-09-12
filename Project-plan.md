@@ -35,5 +35,9 @@
 * Andmete salvestamine andmebaasi (1)
 * Andmebaasi andmete esitamine (sh. JOIN lause) (1)
 * Aknasuuruste tugi (1p/etapp)
+* Automaatteavitus (1p)
+* Veebilehel sisu esitamine kaardil (3p)
+* Otsingumootoritele optimeerimine (3p)
+* Agregeeritud andmete esitamine (1p)
 
 ### We have to earn 21.4p each phase to get 150p in the end.
