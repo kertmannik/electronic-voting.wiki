@@ -26,18 +26,30 @@
 ## Phase completion can be checked on Issue page, we do not have separate document/table for that.
 
 ## Timetable
-### 1. etapp
+### Phase I
 * Rakenduse koodirepositooriumi üles seadmine (1p)
 * Prototüüp (3p)
 * Projektiplaan (5p)
 * Rakenduse ülesseadmine testkeskkonda (5p)
-### 2. etapp
-* Andmete salvestamine andmebaasi (1)
-* Andmebaasi andmete esitamine (sh. JOIN lause) (1)
+
+### Phase II
+* Andmete salvestamine andmebaasi (1p)
+* Andmebaasi andmete esitamine (sh. JOIN lause) (1p)
 * Aknasuuruste tugi (1p/etapp)
 * Automaatteavitus (1p)
 * Veebilehel sisu esitamine kaardil (3p)
 * Otsingumootoritele optimeerimine (3p)
 * Agregeeritud andmete esitamine (1p)
+* Mitmekeelne kasutajaliides (3p)
+
+### Phase III
+* Autentimine (3p)
+* Smart-ID (6p)
+* Leheosade hilisem laadimine (1p)
+
+### Phase IV
+* Andmete surumine (3p)
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
+* Pangalingi kasutamine (3p)
 
 ### We have to earn 21.4p each phase to get 150p in the end.
