@@ -4,7 +4,7 @@
 * CSS
 * Java + Spring Boot
 * Javascript + Angular
-* MySQL DB
+* PostgreSQL DB
 
 ## Team and roles:
 * No leader, democracy rules!!!
