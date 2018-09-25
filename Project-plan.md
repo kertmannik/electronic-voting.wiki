@@ -3,7 +3,7 @@
 * HTML
 * CSS
 * Java + Spring Boot
-* Javascript + Angular
+* Thymeleaf and Bootstrap
 * PostgreSQL DB
 
 ## Team and roles:
