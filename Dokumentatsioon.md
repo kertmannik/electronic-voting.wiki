@@ -26,4 +26,9 @@
 > https://github.com/kertmannik/electronic-voting/pull/39
 
 * 4.7 Mitmekeelne kasutajaliides
+>Keelt saab muuta menüüs vastavatele lippudele vajutades. Valida on eesti ja inglise keele vahel.
+
 > https://github.com/kertmannik/electronic-voting/pull/43
+
+* 4.9 Otsingumootoritele optimeerimine
+> https://github.com/kertmannik/electronic-voting/pull/62
