@@ -1,7 +1,8 @@
 ## Etapp 2
 
 * 3.1 Andmete salvestamine andmebaasi
-> https://github.com/kertmannik/electronic-voting/pull/51
+> https://github.com/kertmannik/electronic-voting/pull/51  
+> Kogu andmebaasiga suhtlus on inspireeritud praktikumijuhendaja [demost](https://github.com/MagnarAr/spring-boot-demo-fall-2018).
 
 * 3.2 Andmebaasi andmete esitamine (sh. JOIN lause)
 > Andmebaasi andmeid esitatakse näiteks leheküljel "Statistika", kus kuvatakse kõikide kandidaatide nimekiri koos neile antud häältega. JOIN lauset on kasutatud, et saaks kandidaadi numbri ja häälte arvu kokku panna tema nime ja erakonnaga.
