@@ -22,3 +22,6 @@
 
 * 4.5 Veebilehel sisu esitamine kaardil
 > https://github.com/kertmannik/electronic-voting/pull/39
+
+* 4.7 Mitmekeelne kasutajaliides
+> https://github.com/kertmannik/electronic-voting/pull/43
