@@ -26,7 +26,7 @@
 > https://github.com/kertmannik/electronic-voting/pull/39
 
 * 4.7 Mitmekeelne kasutajaliides
->Keelt saab muuta menüüs vastavatele lippudele vajutades. Valida on eesti ja inglise keele vahel.
+>Keelt saab muuta menüüs vastavatele lippudele vajutades. Valida on eesti ja inglise keele vahel. Mitmekeelsus on tehtud [tutoriali](https://o7planning.org/en/11691/create-a-multi-language-web-application-with-spring-boot) põhjal.
 
 > https://github.com/kertmannik/electronic-voting/pull/43
 
