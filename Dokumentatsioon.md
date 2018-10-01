@@ -11,7 +11,7 @@
 
 * 3.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
 > https://github.com/kertmannik/electronic-voting/pull/39
-Kaardi markerile vajutades toimub tegevus, mis on tehtud JS-ga.
+> Kaardi markerile vajutades toimub tegevus, mis on tehtud JS-ga.
  
 * 3.6 interaktiivne ehk rakendusesisene abiinfo
 > https://github.com/kertmannik/electronic-voting/pull/41
