@@ -1,5 +1,8 @@
 ## Etapp 2
 
+* x.x Travic Continuous integration
+> https://github.com/kertmannik/electronic-voting/commit/609bb455a12d903c9c8abcb1d9775a69a97487d1
+
 * 3.1 Andmete salvestamine andmebaasi
 > https://github.com/kertmannik/electronic-voting/pull/51  
 > Kogu andmebaasiga suhtlus on inspireeritud praktikumijuhendaja [demost](https://github.com/MagnarAr/spring-boot-demo-fall-2018).
