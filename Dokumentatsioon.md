@@ -52,7 +52,7 @@
 https://github.com/kertmannik/electronic-voting/pull/88
 
 * 4.4 AJAX kasutamine
-> Sai tehtud koos Smart-ID võttega (samuti eelmises punktis mainitud demo põhjal)
+> Sai tehtud koos Smart-ID võttega
 
 * 4.8 Autoriseerimine
 > Kandideerimise lehele ei pääse, kui ei ole sisse logitud. Samuti ei saa avalehel hääletada enne sisselogimist.
