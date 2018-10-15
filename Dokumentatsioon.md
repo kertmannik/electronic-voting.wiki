@@ -41,15 +41,25 @@
 
 ## Etapp 2
 
-* 5.1 Autentimine Smart-ID vahendusel
-> See võte on tehtud praktikumijuhendaja [demo](https://github.com/MagnarAr/spring-boot-demo-fall-2018/commit/2a4868d20a86df4978b3bb7fb1cc3cc159af585e) põhjal.
+* 3.5 Leheosade hilisem laadimine
+> https://github.com/kertmannik/electronic-voting/pull/74
 
-> https://github.com/kertmannik/electronic-voting/pull/79
+* 3.11 Automaatteavitus
+> https://github.com/kertmannik/electronic-voting/pull/78
+
+* 4.1 Andmete surumine (st. data push)
+> Sai tehtud reaalajas hääletamisega.
+https://github.com/kertmannik/electronic-voting/pull/88
 
 * 4.4 AJAX kasutamine
 > Sai tehtud koos Smart-ID võttega (samuti eelmises punktis mainitud demo põhjal)
 
 * 4.8 Autoriseerimine
 > Kandideerimise lehele ei pääse, kui ei ole sisse logitud. Samuti ei saa avalehel hääletada enne sisselogimist.
+
+* 5.1 Autentimine Smart-ID vahendusel
+> See võte on tehtud praktikumijuhendaja [demo](https://github.com/MagnarAr/spring-boot-demo-fall-2018/commit/2a4868d20a86df4978b3bb7fb1cc3cc159af585e) põhjal.
+
+> https://github.com/kertmannik/electronic-voting/pull/79
 
 >https://github.com/kertmannik/electronic-voting/pull/84
