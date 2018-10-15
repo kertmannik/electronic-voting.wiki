@@ -3,7 +3,7 @@
 * x.x Travic Continuous integration
 > https://github.com/kertmannik/electronic-voting/commit/609bb455a12d903c9c8abcb1d9775a69a97487d1
 
-## Etapp 2
+## Etapp 3
 
 * 3.1 Andmete salvestamine andmebaasi
 > https://github.com/kertmannik/electronic-voting/pull/51  
