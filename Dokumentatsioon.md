@@ -56,10 +56,9 @@ https://github.com/kertmannik/electronic-voting/pull/88
 
 * 4.8 Autoriseerimine
 > Kandideerimise lehele ei pääse, kui ei ole sisse logitud. Samuti ei saa avalehel hääletada enne sisselogimist.
+>https://github.com/kertmannik/electronic-voting/pull/84
 
 * 5.1 Autentimine Smart-ID vahendusel
 > See võte on tehtud praktikumijuhendaja [demo](https://github.com/MagnarAr/spring-boot-demo-fall-2018/commit/2a4868d20a86df4978b3bb7fb1cc3cc159af585e) põhjal.
 
 > https://github.com/kertmannik/electronic-voting/pull/79
-
->https://github.com/kertmannik/electronic-voting/pull/84
