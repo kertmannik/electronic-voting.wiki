@@ -64,3 +64,5 @@
 > See võte on tehtud praktikumijuhendaja [demo](https://github.com/MagnarAr/spring-boot-demo-fall-2018/commit/2a4868d20a86df4978b3bb7fb1cc3cc159af585e) põhjal.
 
 > https://github.com/kertmannik/electronic-voting/pull/79
+
+## Etapp 4
