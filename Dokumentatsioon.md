@@ -66,3 +66,9 @@
 > https://github.com/kertmannik/electronic-voting/pull/79
 
 ## Etapp 4
+
+* 3.9 Meldimine
+> https://github.com/kertmannik/electronic-voting/pull/124
+
+* 5.2 Statistika kogumine oma veebilehe külastajate kohta
+> https://github.com/kertmannik/electronic-voting/pull/109
