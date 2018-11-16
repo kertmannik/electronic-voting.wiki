@@ -21,7 +21,7 @@
 ![](https://lh3.googleusercontent.com/woY9UIYbyvlQ2CfBsis1tv-EHbO4pc6-BzphQ1hHMRypg8Qatx0760B0NI8nkSObbRCfpfrt422SJNRNh_sRzISPFFjFq4JQGUng9TDJ4qn8_sybVAX0pmCWbR1zakndtYJztFEPhbzWFXe3mgWjWjjvVx147lm0hNgkUl0wt4jd4CvWhUZ2rydG3D7D7hH38bNWYWPry-YOYIdSsjx3nCHfdR9i4mE3-QxG6-HYJjlkfxDg_B2voejlZ77v4qccX90vHrhAnKPyA2lgzAJgCk97e-o_JKHIKknJS4VMntZ4f3qy-21TnwgNSzn4NDlwnR7cWL3CmkIBp5SzlDWn9gFlTOkXzCzR-UZ-ST0U9MBJ6piqbtlW7-YY8PRIfsn4SUl3TASjxk0OUPWcENq_xh0VkiL8LKODG3Emdu-fRvZ3GgfoMdOFHgcc_CeF7CPlKEnztqMRQbnJoBGfQSi-0y15j2aUrAFIZdhxgKIPjbM7U_hF2pXMJ70ES80bqGd6p9ASg0wpGime3ASmR2FoRbga8_I2bDtJ0Rr41oDdAGhwB2dzPBWDvD42FpiVTbyf4jmmdTojK15zm1BHLmMID-ftFUd9vwtV9iT1JkERsWMyldKaqncTM4whNHzsAn8aS9pXNIm6Bk25b_jsKCXe9osI=w1056-h700-no)
 
 * Esimene soovitus on kriitiline CSS ja JS kirjutada _inline_, aga Siim ei lubanud nii teha, seega me ei tee.
-* Piltide puhul soovitati kasutada next-gen formaate ning muuta pilte väiksemaks. Muutsime igal lehel kasutatavad piltid (taust, keeled, logo) PNG asemel WebP-ks ning vähendasime suuruseid.
+* Piltide puhul soovitati kasutada next-gen formaate ning muuta pilte väiksemaks. Muutsime igal lehel kasutatavad pildid (taust, keeled, logo) PNG asemel WebP-ks ning vähendasime suuruseid.
 * Soovitati ka eemaldada CSS-is reeglid, mida ei kasutata, aga kuna tegemist on Bootstrapi enda CSS-iga, siis ei hakka me seda tegema. Meie enda kirjutatud CSS-is pole ebavajalikke asju.
 * _Enable compression_ võtsime kasutusele.
 
