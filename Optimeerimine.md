@@ -24,6 +24,7 @@
 * Piltide puhul soovitati kasutada next-gen formaate ning muuta pilte väiksemaks. Muutsime igal lehel kasutatavad pildid (taust, keeled, logo) PNG asemel WebP-ks ning vähendasime suuruseid.
 * Soovitati ka eemaldada CSS-is reeglid, mida ei kasutata, aga kuna tegemist on Bootstrapi enda CSS-iga, siis ei hakka me seda tegema. Meie enda kirjutatud CSS-is pole ebavajalikke asju.
 * _Enable compression_ võtsime kasutusele.
+* Vähendasime ka CSS-i ja JS-i faile (tõstsime neid kokku).
 
 ## Optimeerimise järgsed näitajad
 
@@ -38,3 +39,5 @@
 ### PageSpeed
 
 ![](https://lh3.googleusercontent.com/FSTRZ5BmtpgIFSTwPoPAEf_jS9BM-AalLslagEQW6L1sqj6YVuD7hpE53oeV2a53DjcxZDIM100d9ut94_DM4oNujy77RZpY1DVGMwQdtPcI1A21syU5uhuAOwoyY5AryPuOk5JM0u9KgNC1XCaQJV4tcDfqYswzYTb06okOkxgZfxI1VDQA3j4M8_98u-cVsfGXRReC_6jB47WeGYITN7G6gHVHkauiEhfj7pl_sSaYrIki5XJF56QjekSVCYJ19rPA2-p_TTVSXFzNaXNOISYqD9yg1xoGCLnujcIvd1QlsIEi4AF4xEDUu3v0SV1LlUdOMAGkWLEBtleTkmSEJNagNPhZBWtouXI83DXXZ8_HH7dh6iEgApyCkv_iIGzI4-HpGlcE2sD0dXj5hOeGPy3N-iU8gjBU2w2WpHnOKQF3hFONZXXBdJcsNVKuJSr-zJGXkRpSjAtyCmhla8laM33RyULVvJ1_u7tWcL5F3QMfY9-CDVDY_YfIvyYHMjn-_jkb2QZRJnk6scBPhaxi6CVSIWxqgSIT4XYUW5JIWlBBH2ETPesrd-BTMJS_bjwgOfAZSqVwpCpBB1strkcX0Cwo3lxluY7ze4U7cjmVoB-UvNtBY7QVRozLC2wXV5AcSkaohvef-OSDsNUwpcaCgiC6=w1062-h494-no)
+
+[Pull request](https://github.com/kertmannik/electronic-voting/pull/142)
