@@ -76,3 +76,4 @@
 ## Etapp 5
 
 * 6.3 Jõudlustestid
+> https://github.com/kertmannik/electronic-voting/wiki/J%C3%B5udlustestid
