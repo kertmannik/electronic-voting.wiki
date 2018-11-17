@@ -72,3 +72,7 @@
 
 * 5.2 Statistika kogumine oma veebilehe külastajate kohta
 > https://github.com/kertmannik/electronic-voting/pull/109
+
+## Etapp 5
+
+* 6.3 Jõudlustestid
