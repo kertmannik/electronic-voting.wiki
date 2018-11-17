@@ -14,3 +14,4 @@ https://app.loadimpact.com/k6/anonymous/9fa4dc6085514fffaac6b06df68c9c98
 ![blazemeterafter](https://user-images.githubusercontent.com/14811021/48662765-69242700-ea8f-11e8-9f1b-e0689c103d47.PNG)
 # Analüüs
 Tegime teste kahes keskkonnas: Blazemeter ja Load Impact. Mõlemas käis meie rakenduse erinevatel lehtedel ja tegi seda korraga kuni 50 kasutajaga ning kõik testid olid pikkusega 5 minutit.
+Sooritasime teste kahel korral: enne optimeerimist ja pärast antud tegevust. Optimeerimise vilju on selgelt näha: osad tulemused on nt Blazemeter keskkonnas pea 50% madalamad, kui nad olid enne optimeerimist.
