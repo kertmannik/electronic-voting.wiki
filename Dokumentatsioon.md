@@ -75,6 +75,10 @@
 
 ## Etapp 5
 
+* 6.1 Päringute arvu ja mahu piiramine
+> https://github.com/kertmannik/electronic-voting/wiki/Optimeerimine
+> https://github.com/kertmannik/electronic-voting/pull/142
+
 * 6.2 Automaattestid
 > https://github.com/kertmannik/electronic-voting/wiki/Automaattestid (Wiki lehekülg)  
 > https://github.com/kertmannik/electronic-voting/pull/143  
