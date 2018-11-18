@@ -75,5 +75,12 @@
 
 ## Etapp 5
 
+* 6.2 Automaattestid
+> https://github.com/kertmannik/electronic-voting/wiki/Automaattestid (Wiki lehekülg)  
+> https://github.com/kertmannik/electronic-voting/pull/143  
+> https://github.com/kertmannik/electronic-voting/pull/145  
+> https://github.com/kertmannik/electronic-voting/pull/144  
+> https://github.com/kertmannik/electronic-voting/pull/141  
+
 * 6.3 Jõudlustestid
 > https://github.com/kertmannik/electronic-voting/wiki/J%C3%B5udlustestid
